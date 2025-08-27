@@ -1,7 +1,7 @@
 from django.db import transaction
 from django.utils import timezone
-from django.core.exceptions import ValidationError, ObjectDoesNotExist
-from .models import Player, Level, Prize, PlayerLevel, LevelPrize
+from django.core.exceptions import ValidationError
+from .models import Prize, PlayerLevel, LevelPrize
 
 
 @transaction.atomic
